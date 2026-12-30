@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "LU4 Black HUD",
+  "version": "0.1.0",
+  "identifier": "com.lu4black.hud",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "hud",
+        "title": "LU4 Black HUD",
+        "width": 340,
+        "height": 560,
+        "transparent": true,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": false,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src http://127.0.0.1:8000 http://localhost:8000 https://*; img-src 'self' data:"
+    }
+  }
+}

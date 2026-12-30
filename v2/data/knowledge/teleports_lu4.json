@@ -1,0 +1,80 @@
+{
+  "server": "Lu4 - Grey",
+  "note": "Уніфікована таблиця міст і популярних точок ТП. Поле number (1, 2, 3...) та verified заповнюються за скріншотами Gatekeeper саме з LU4 Grey, щоб нумерація була точною.",
+  "points": [
+    { "townEn": "Talking Island", "townUk": "Острів Балакучого (Talking Island)", "tpNameEn": "Talking Island Village", "tpNameUk": "Село на Острові", "gx": -84169, "gy": 244693, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Talking Island", "townUk": "Острів Балакучого", "tpNameEn": "Elven Ruins", "tpNameUk": "Руїни Ельфів", "gx": 49080, "gy": 248300, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Elven Village", "townUk": "Село Ельфів", "tpNameEn": "Elven Village", "tpNameUk": "Село Ельфів", "gx": 46934, "gy": 51467, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Elven Village", "townUk": "Село Ельфів", "tpNameEn": "Elven Fortress", "tpNameUk": "Фортеця Ельфів", "gx": 21960, "gy": 74720, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Dark Elven Village", "townUk": "Село Темних Ельфів", "tpNameEn": "Dark Elven Village", "tpNameUk": "Село Темних Ельфів", "gx": 9745, "gy": 15606, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Dark Elven Village", "townUk": "Село Темних Ельфів", "tpNameEn": "Dark Forest", "tpNameUk": "Темний Ліс", "gx": -53880, "gy": 79820, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Dark Elven Village", "townUk": "Село Темних Ельфів", "tpNameEn": "School of Dark Arts", "tpNameUk": "Школа Темної Магії", "gx": -47220, "gy": 53280, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Orc Village", "townUk": "Село Орків", "tpNameEn": "Orc Village", "tpNameUk": "Село Орків", "gx": -44836, "gy": -112352, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Dwarven Village", "townUk": "Село Гномів", "tpNameEn": "Dwarven Village", "tpNameUk": "Село Гномів", "gx": 115113, "gy": -178212, "number": null, "verified": false, "isTown": true },
+
+    { "townEn": "Gludin", "townUk": "Глудін", "tpNameEn": "Gludin Village", "tpNameUk": "Місто Глудін", "gx": -80826, "gy": 149775, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Gludin", "townUk": "Глудін", "tpNameEn": "Wasteland", "tpNameUk": "Пустка (Wasteland)", "gx": -20050, "gy": 197900, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Gludin", "townUk": "Глудін", "tpNameEn": "Abandoned Camp", "tpNameUk": "Закинутий Табір", "gx": -48300, "gy": 146800, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Gludin", "townUk": "Глудін", "tpNameEn": "Fellmere Harvesting Grounds", "tpNameUk": "Угіддя Фелмер", "gx": -73800, "gy": 115600, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Gludio", "townUk": "Глудіо", "tpNameEn": "Town of Gludio", "tpNameUk": "Місто Глудіо", "gx": -12672, "gy": 122776, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Gludio", "townUk": "Глудіо", "tpNameEn": "Ruins of Agony", "tpNameUk": "Руїни Агонії", "gx": -42550, "gy": 121900, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Gludio", "townUk": "Глудіо", "tpNameEn": "Ruins of Despair", "tpNameUk": "Руїни Відчаю", "gx": -20100, "gy": 137800, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Gludio", "townUk": "Глудіо", "tpNameEn": "Ant Nest", "tpNameUk": "Мурашник (Ant Nest)", "gx": -10000, "gy": 176500, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Dion", "townUk": "Діон", "tpNameEn": "Town of Dion", "tpNameUk": "Місто Діон", "gx": 15670, "gy": 142983, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Dion", "townUk": "Діон", "tpNameEn": "Cruma Marshlands", "tpNameUk": "Болота Круми", "gx": 6350, "gy": 119200, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Dion", "townUk": "Діон", "tpNameEn": "Cruma Tower", "tpNameUk": "Вежа Круми", "gx": 17192, "gy": 114178, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Dion", "townUk": "Діон", "tpNameEn": "Execution Grounds", "tpNameUk": "Земля Страчених", "gx": 47000, "gy": 148500, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Dion", "townUk": "Діон", "tpNameEn": "Partisan's Hideaway", "tpNameUk": "Схованка Партизанів", "gx": 45600, "gy": 124600, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Dion", "townUk": "Діон", "tpNameEn": "Bee Hive", "tpNameUk": "Вулик (Bee Hive)", "gx": 21800, "gy": 176000, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Dion", "townUk": "Діон", "tpNameEn": "Plains of Dion", "tpNameUk": "Рівнини Діона", "gx": 1700, "gy": 155000, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Giran", "townUk": "Гіран", "tpNameEn": "Town of Giran", "tpNameUk": "Місто Гіран", "gx": 83400, "gy": 147943, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Giran", "townUk": "Гіран", "tpNameEn": "Dragon Valley", "tpNameUk": "Долина Драконів", "gx": 73000, "gy": 118400, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Giran", "townUk": "Гіран", "tpNameEn": "Antharas' Lair", "tpNameUk": "Лігво Антараса", "gx": 131355, "gy": 114451, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Giran", "townUk": "Гіран", "tpNameEn": "Hardin's Private Academy", "tpNameUk": "Академія Хардіна", "gx": 105918, "gy": 109759, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Giran", "townUk": "Гіран", "tpNameEn": "Breka's Stronghold", "tpNameUk": "Оплот Брека", "gx": 79800, "gy": 129700, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Giran", "townUk": "Гіран", "tpNameEn": "Devil's Isle", "tpNameUk": "Острів Диявола", "gx": 42000, "gy": 206500, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Giran", "townUk": "Гіран", "tpNameEn": "Gorgon Flower Garden", "tpNameUk": "Сад Горгон", "gx": 113500, "gy": 134500, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Heine", "townUk": "Хейн", "tpNameEn": "Heine", "tpNameUk": "Місто Хейн", "gx": 111409, "gy": 219364, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Heine", "townUk": "Хейн", "tpNameEn": "Alligator Island", "tpNameUk": "Острів Алігаторів", "gx": 109900, "gy": 173300, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Heine", "townUk": "Хейн", "tpNameEn": "Field of Silence", "tpNameUk": "Поле Безмовності", "gx": 78000, "gy": 182500, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Heine", "townUk": "Хейн", "tpNameEn": "Field of Whispers", "tpNameUk": "Поле Шепотів", "gx": 85000, "gy": 209000, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Heine", "townUk": "Хейн", "tpNameEn": "Garden of Eva", "tpNameUk": "Сад Єви", "gx": 82700, "gy": 236800, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Heine", "townUk": "Хейн", "tpNameEn": "Innadril Territory", "tpNameUk": "Територія Іннадріла", "gx": 115800, "gy": 200500, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Oren", "townUk": "Орен", "tpNameEn": "Town of Oren", "tpNameUk": "Місто Орен", "gx": 82956, "gy": 53162, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Oren", "townUk": "Орен", "tpNameEn": "Sea of Spores", "tpNameUk": "Море Спор", "gx": 64328, "gy": 26803, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Oren", "townUk": "Орен", "tpNameEn": "Ivory Tower", "tpNameUk": "Вежа Слонової Кістки", "gx": 85337, "gy": 12728, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Oren", "townUk": "Орен", "tpNameEn": "Plains of the Lizardmen", "tpNameUk": "Рівнини Ящірок", "gx": 87252, "gy": 85514, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Oren", "townUk": "Орен", "tpNameEn": "Timak Outpost", "tpNameUk": "Аванпост Тімак", "gx": 67200, "gy": 72500, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Oren", "townUk": "Орен", "tpNameEn": "Forest of Evil", "tpNameUk": "Ліс Зла", "gx": 95000, "gy": 43000, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Hunters Village", "townUk": "Гантерс", "tpNameEn": "Hunters Village", "tpNameUk": "Село Мисливців", "gx": 117110, "gy": 76883, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Hunters Village", "townUk": "Гантерс", "tpNameEn": "Enchanted Valley", "tpNameUk": "Зачарована Долина", "gx": 124900, "gy": 61900, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Hunters Village", "townUk": "Гантерс", "tpNameEn": "The Forest of Mirrors", "tpNameUk": "Ліс Дзеркал", "gx": 141900, "gy": 79800, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Hunters Village", "townUk": "Гантерс", "tpNameEn": "Anghel Waterfall", "tpNameUk": "Водоспад Анхель", "gx": 164800, "gy": 83000, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Aden", "townUk": "Аден", "tpNameEn": "Town of Aden", "tpNameUk": "Місто Аден", "gx": 146783, "gy": 25808, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Aden", "townUk": "Аден", "tpNameEn": "The Giant's Cave", "tpNameUk": "Печера Гігантів", "gx": 174500, "gy": 52700, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Aden", "townUk": "Аден", "tpNameEn": "Blazing Swamp", "tpNameUk": "Палаючі Болота", "gx": 156900, "gy": -14600, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Aden", "townUk": "Аден", "tpNameEn": "Tower of Insolence", "tpNameUk": "Вежа Зухвалості (ToI)", "gx": 114649, "gy": 11115, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Aden", "townUk": "Аден", "tpNameEn": "Forsaken Plains", "tpNameUk": "Забуті Рівнини", "gx": 168000, "gy": 33000, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Aden", "townUk": "Аден", "tpNameEn": "Silent Valley", "tpNameUk": "Долина Безмовності", "gx": 170500, "gy": 55600, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Aden", "townUk": "Аден", "tpNameEn": "Fields of Massacre", "tpNameUk": "Поля Битв", "gx": 185000, "gy": -14000, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Goddard", "townUk": "Годдард", "tpNameEn": "Town of Goddard", "tpNameUk": "Місто Годдард", "gx": 147928, "gy": -55273, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Goddard", "townUk": "Годдард", "tpNameEn": "Hot Springs", "tpNameUk": "Гарячі Джерела", "gx": 144500, "gy": -112500, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Goddard", "townUk": "Годдард", "tpNameEn": "Varka Silenos Barracks", "tpNameUk": "Табір Варка", "gx": 124900, "gy": -41600, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Goddard", "townUk": "Годдард", "tpNameEn": "Ketra Orc Outpost", "tpNameUk": "Табір Кетра", "gx": 148000, "gy": -70000, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Rune", "townUk": "Руна", "tpNameEn": "Rune Township", "tpNameUk": "Місто Руна", "gx": 43835, "gy": -47749, "number": null, "verified": false, "isTown": true },
+    { "townEn": "Rune", "townUk": "Руна", "tpNameEn": "Swamp of Screams", "tpNameUk": "Болото Криків", "gx": 70000, "gy": -50300, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Rune", "townUk": "Руна", "tpNameEn": "Forest of the Dead", "tpNameUk": "Ліс Мертвих", "gx": 52100, "gy": -54200, "number": null, "verified": false, "isTown": false },
+    { "townEn": "Rune", "townUk": "Руна", "tpNameEn": "Valley of Saints", "tpNameUk": "Долина Святих", "gx": 67900, "gy": -72000, "number": null, "verified": false, "isTown": false },
+
+    { "townEn": "Schuttgart", "townUk": "Шуттгарт", "tpNameEn": "Town of Schuttgart", "tpNameUk": "Місто Шуттгарт", "gx": 87126, "gy": -143520, "number": null, "verified": false, "isTown": true }
+  ]
+}

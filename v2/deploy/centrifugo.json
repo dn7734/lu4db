@@ -1,0 +1,52 @@
+{
+  "engine": {
+    "type": "redis",
+    "redis": {
+      "address": "redis://valkey:6379"
+    }
+  },
+  "client": {
+    "allowed_origins": ["*"],
+    "anonymous": true
+  },
+  "channel": {
+    "namespaces": [
+      {
+        "name": "market",
+        "presence": false,
+        "history_size": 2000,
+        "history_ttl": "300s",
+        "force_recovery": true,
+        "allow_subscribe_for_client": true,
+        "allow_subscribe_for_anonymous": true
+      },
+      {
+        "name": "signals",
+        "presence": false,
+        "history_size": 2000,
+        "history_ttl": "300s",
+        "force_recovery": true,
+        "allow_subscribe_for_client": true,
+        "allow_subscribe_for_anonymous": true
+      },
+      {
+        "name": "tavern",
+        "presence": false,
+        "history_size": 2000,
+        "history_ttl": "300s",
+        "force_recovery": true,
+        "allow_subscribe_for_client": true,
+        "allow_subscribe_for_anonymous": true
+      },
+      {
+        "name": "user",
+        "presence": false,
+        "history_size": 500,
+        "history_ttl": "300s",
+        "force_recovery": true,
+        "allow_subscribe_for_client": false,
+        "allow_user_limited_channels": true
+      }
+    ]
+  }
+}

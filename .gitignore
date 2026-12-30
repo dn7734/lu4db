@@ -1,0 +1,38 @@
+# Dependencies & build artifacts
+node_modules/
+v2/frontend/node_modules/
+v2/frontend/dist/
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs, backups & temp files
+*.log
+*.log.*
+*.bak
+*.tmp
+app/logs/
+app/last_market_capture_*
+v2/data/server.log
+v2/data/lu4_v2.db-wal
+v2/data/lu4_v2.db-shm
+app/data/
+
+# Legacy local runtime DB & huge backup snapshots
+app/lu4_db.json
+app/lu4_db.backup_*.json
+app/lu4_db_tavern.json
+
+# Saved local reference HTML pages
+Покупка персонажа.html
+Покупка персонажа_files/
+Таверна.html
+Таверна_files/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/

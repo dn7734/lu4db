@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: lu4-black-companion
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/v2/health
+    envVars:
+      - key: PORT
+        value: "10000"
