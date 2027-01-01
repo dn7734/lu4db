@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass, field
 import os
+import secrets
 from typing import List
 
 
@@ -27,9 +28,9 @@ class Settings:
     centrifugo_api_url: str = field(default_factory=lambda: os.environ.get("CENTRIFUGO_API_URL") or "")
     centrifugo_api_key: str = field(default_factory=lambda: os.environ.get("CENTRIFUGO_API_KEY") or "")
     centrifugo_hmac_secret: str = field(
-        default_factory=lambda: os.environ.get("CENTRIFUGO_TOKEN_HMAC_SECRET") or "dev_hmac_secret_change_me"
+        default_factory=lambda: os.environ.get("CENTRIFUGO_TOKEN_HMAC_SECRET") or secrets.token_urlsafe(32)
     )
-    app_secret_key: str = field(default_factory=lambda: os.environ.get("APP_SECRET_KEY") or "dev_secret_change_me")
+    app_secret_key: str = field(default_factory=lambda: os.environ.get("APP_SECRET_KEY") or secrets.token_urlsafe(32))
     allowed_origins: List[str] = field(
         default_factory=lambda: _split_csv(
             os.environ.get("ALLOWED_ORIGINS")

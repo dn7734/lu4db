@@ -26,7 +26,13 @@ jobs:
           node-version: "22"
           cache: "npm"
           cache-dependency-path: v2/frontend/package-lock.json
-      - name: Install dependencies
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend deps for snapshot export
+        run: pip install --no-cache-dir sqlalchemy>=2.0.35 pydantic>=2.9.0 fastapi>=0.115.0
+      - name: Install frontend dependencies
         working-directory: v2/frontend
         run: npm ci
       - name: Build SPA for GitHub Pages
@@ -35,6 +41,8 @@ jobs:
           VITE_BASE_PATH: "./"
           VITE_API_BASE: "${{ vars.VITE_API_BASE }}"
         run: npm run build
+      - name: Export sanitized public snapshot & maps
+        run: python v2/backend/scripts/export_static_snapshot.py --out v2/frontend/dist
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

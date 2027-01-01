@@ -24,7 +24,29 @@ class TestReleaseAndGitPages(unittest.TestCase):
         self.assertIn('branches: ["main"]', text)
         self.assertIn('VITE_BASE_PATH: "./"', text)
         self.assertIn("actions/deploy-pages@v4", text)
+        self.assertIn("export_static_snapshot.py", text)
         self.assertIn("v2/frontend/dist", text)
+
+    def test_security_hashing_secrets_and_response_headers(self) -> None:
+        hud_cli = (Path(ROOT) / "app/v2_hud_client.py").read_text(encoding="utf-8")
+        self.assertNotIn("hashlib.sha1", hud_cli)
+        self.assertIn("hashlib.sha256", hud_cli)
+
+        cfg_py = (Path(ROOT) / "v2/backend/app/config.py").read_text(encoding="utf-8")
+        self.assertNotIn("dev_secret_change_me", cfg_py)
+        self.assertNotIn("dev_hmac_secret_change_me", cfg_py)
+        self.assertIn("secrets.token_urlsafe(32)", cfg_py)
+
+        auth_py = (Path(ROOT) / "v2/backend/app/auth.py").read_text(encoding="utf-8")
+        self.assertIn("hashlib.sha256", auth_py)
+        self.assertIn("hmac.compare_digest", auth_py)
+
+        client = TestClient(v2_app)
+        r = client.get("/api/v2/health")
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(r.headers.get("x-content-type-options"), "nosniff")
+        self.assertEqual(r.headers.get("x-frame-options"), "DENY")
+        self.assertEqual(r.headers.get("referrer-policy"), "strict-origin-when-cross-origin")
 
     def test_gitignore_excludes_runtime_noise_and_keeps_seed_db(self) -> None:
         gi = (Path(ROOT) / ".gitignore").read_text(encoding="utf-8")

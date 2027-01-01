@@ -99,7 +99,7 @@ def build_market_event_payload(
             f"{item.lower()}|{lot_type}|{price}|{qty}|{seller.lower()}|"
             f"{city.lower()}|{enchant}|{sa.lower()}|{rarity.lower()}|{source}|{bucket}"
         )
-        raw_eid = "hud_" + hashlib.sha1(sig.encode("utf-8", errors="ignore")).hexdigest()[:24]
+        raw_eid = "hud_" + hashlib.sha256(sig.encode("utf-8", errors="ignore")).hexdigest()[:24]
 
     payload: Dict[str, Any] = {
         "event_id": raw_eid,

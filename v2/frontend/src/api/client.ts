@@ -1,3 +1,5 @@
+import { tryStaticFallback } from "./staticFallback";
+
 export interface DashboardStats {
   catalogCount: number;
   lotsCount: number;
@@ -566,10 +568,14 @@ export function resolveApiUrl(path: string): string {
 }
 
 export function resolveAssetUrl(path: string): string {
-  if (!path || /^https?:\/\//i.test(path)) return path;
+  if (!path || /^https?:\/\//i.test(path) || path.startsWith("./")) return path;
   if (!path.startsWith("/")) return path;
   const base = getApiBaseUrl();
-  return base ? `${base}${path}` : path;
+  if (base) return `${base}${path}`;
+  if (typeof window !== "undefined" && window.location.hostname.endsWith("github.io")) {
+    return `.${path}`;
+  }
+  return path;
 }
 
 export function getSavedApiKey(): string {
@@ -599,18 +605,33 @@ async function apiFetch<T>(path: string, init?: RequestInit): Promise<T> {
   if (init?.body && !headers.has("Content-Type")) {
     headers.set("Content-Type", "application/json");
   }
-  const resp = await fetch(resolveApiUrl(path), { ...init, headers });
-  if (!resp.ok) {
-    let msg = `HTTP ${resp.status}`;
-    try {
-      const errBody = await resp.json();
-      if (errBody && typeof errBody.detail === "string") msg = errBody.detail;
-    } catch {
-      // ignore non-json error
+  const method = (init?.method || "GET").toUpperCase();
+  const canFallback = method === "GET" && !getApiBaseUrl();
+  try {
+    const resp = await fetch(resolveApiUrl(path), { ...init, headers });
+    const ct = resp.headers.get("content-type") || "";
+    if (!resp.ok || (canFallback && !ct.includes("application/json"))) {
+      if (canFallback) {
+        const snap = await tryStaticFallback<T>(path);
+        if (snap !== null) return snap;
+      }
+      let msg = `HTTP ${resp.status}`;
+      try {
+        const errBody = await resp.json();
+        if (errBody && typeof errBody.detail === "string") msg = errBody.detail;
+      } catch {
+        // ignore non-json error
+      }
+      throw new Error(msg);
     }
-    throw new Error(msg);
+    return (await resp.json()) as T;
+  } catch (err) {
+    if (canFallback) {
+      const snap = await tryStaticFallback<T>(path);
+      if (snap !== null) return snap;
+    }
+    throw err;
   }
-  return resp.json() as Promise<T>;
 }
 
 export const v2Api = {

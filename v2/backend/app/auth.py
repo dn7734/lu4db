@@ -3,6 +3,7 @@
 from dataclasses import dataclass
 from datetime import datetime, timezone
 import hashlib
+import hmac
 import secrets
 from typing import Callable, Optional
 
@@ -16,6 +17,12 @@ from app.db.session import get_db
 
 def hash_api_key(raw_key: str) -> str:
     return hashlib.sha256(raw_key.encode("utf-8")).hexdigest()
+
+
+def verify_api_key_hash(raw_key: str, expected_hash: str) -> bool:
+    """Constant-time verification of an API key against a stored SHA-256 hex digest."""
+    actual = hash_api_key(raw_key)
+    return hmac.compare_digest(actual, str(expected_hash or ""))
 
 
 def generate_api_key(prefix: str = "lu4_hud") -> str:
